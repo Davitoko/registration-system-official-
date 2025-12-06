@@ -1,0 +1,85 @@
+/* style.css */
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f2f2f2;
+  margin: 20px;
+  color: #333;
+}
+
+header {
+  text-align: center;
+  background: #4a90e2;
+  color: white;
+  padding: 10px;
+}
+
+section {
+  background: white;
+  padding: 15px;
+  margin-top: 20px;
+}
+
+fieldset {
+  border: 1px solid #ccc;
+  padding: 10px;
+}
+
+legend {
+  font-weight: bold;
+}
+
+label {
+  font-weight: bold;
+}
+
+input[type="text"],
+input[type="tel"],
+input[type="date"],
+select,
+textarea {
+  width: 100%;
+  padding: 6px;
+  margin-top: 3px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+
+input[type="submit"],
+input[type="reset"] {
+  padding: 6px 12px;
+  border: none;
+  cursor: pointer;
+  margin-right: 10px;
+  color: #fff;
+}
+
+input[type="submit"] {
+  background: #4a90e2;
+}
+
+input[type="reset"] {
+  background: #999;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th {
+  background: #4a90e2;
+  color: white;
+  padding: 8px;
+  text-align: left;
+}
+
+td {
+  padding: 8px;
+  border-bottom: 1px solid #ddd;
+}
+
+hr {
+  margin-top: 30px;
+}
